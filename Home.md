@@ -7,4 +7,5 @@ Daarnaast kregen ze bij de presentatie een introductie van media-query's dus heb
 
 ## 20 September 
 
-Vandaag heb ik meegekeken met hoe de eerstejaars de kampvuur sessie hielden, hiermee heb ik vooral aangespoord om het goed te documenteren. Ook heb ik bij elke tafel de studenten duidelijk gemaakt dat het belangrijk is dat ze voor vrijdag hun bewijslast in Portflow zetten.
+Vandaag heb ik meegekeken met hoe de eerstejaars de kampvuur sessie hielden, hiermee heb ik vooral duidelijk gemaakt om het goed te documenteren. [Hier](https://github.com/rileyesther/your-tribe-squad-page/wiki/%F0%9F%94%A5Kampvuursessie) is de wiki van het groepje die ik heb begeleid met de kampvuursessie.
+Daarnaast heb ik bij elke tafel de studenten aangespoord om de bewijslast voor vrijdag in Portflow te zetten.
