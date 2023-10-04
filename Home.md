@@ -16,3 +16,4 @@ Vandaag heb ik rondgekeken bij eerstejaars studenten over hoe ze wireframes en w
 
 ## 4 Oktober
 
+Vandaag heb ik bij een groepje hun css bekeken
