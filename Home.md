@@ -9,3 +9,10 @@ Daarnaast kregen ze bij de presentatie een introductie van media-query's dus heb
 
 Vandaag heb ik meegekeken met hoe de eerstejaars de kampvuur sessie hielden, hiermee heb ik vooral duidelijk gemaakt om het goed te documenteren. [Hier](https://github.com/rileyesther/your-tribe-squad-page/wiki/%F0%9F%94%A5Kampvuursessie) is de wiki van het groepje die ik heb begeleid met de kampvuursessie.
 Daarnaast heb ik bij elke tafel de studenten aangespoord om de bewijslast voor vrijdag in Portflow te zetten.
+
+## 27 September 
+
+Vandaag heb ik rondgekeken bij eerstejaars studenten over hoe ze wireframes en wireflows maakten. Hierbij heb ik hier en daar tips gegeven over het schetsen.
+
+## 4 Oktober
+
